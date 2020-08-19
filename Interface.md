@@ -1,3 +1,3 @@
 The basic interface design is shown below. Features such as game instructions and menu items such as start and stop and sound options are additional features to be added in the final version.
 ![Interface design](https://github.com/TheoBraithwaite/Starlink-Saga/blob/master/Image%20files/baseinterface.PNG)
-<img width="300" alt="portfolio_view" src="https://github.com/TheoBraithwaite/Starlink-Saga/blob/master/Image%20files/baseinterface.PNG">
+<img width="600" alt="portfolio_view" src="https://github.com/TheoBraithwaite/Starlink-Saga/blob/master/Image%20files/baseinterface.PNG">

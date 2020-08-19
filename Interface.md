@@ -1,0 +1,2 @@
+The basic interface design is shown below. Features such as game instructions and menu items such as start and stop and sound options are additional features to be added in the final version.
+![](https://drive.google.com/file/d/1ozqajMhsUlJGDrqc8MqvQODaQHRLvnhZ/view?usp=sharing)

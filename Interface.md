@@ -1,2 +1,2 @@
 The basic interface design is shown below. Features such as game instructions and menu items such as start and stop and sound options are additional features to be added in the final version.
-![Interface design](https://imgur.com/a/2TVuUya)
+![Interface design](https://imgur.com/HqfATGS)

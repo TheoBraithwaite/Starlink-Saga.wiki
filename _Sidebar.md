@@ -1,9 +1,7 @@
 # Overview
-[Quick start](Quick-start)	 
+ [Home](Home)	 
 
- [Examples](Examples)	
-
- [Features](Features)	
+ [About](About)	
 # Design
 Wireframe`br`
 Interface

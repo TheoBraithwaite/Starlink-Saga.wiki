@@ -1,10 +1,11 @@
 # Overview
- [Home](Home)	 
+ [Home](Home)
+	 
  [About](About)	
 # Design
-Wireframe`br`
-Interface
+ [Wireframe](Wireframe)
+ [Interface](Interface)
 # Testing
-Version 1
-Version 2
-Version 3
+ [Version 1](Version 1)
+ [Version 2](Version 2)
+ [Version 3](Version 3)

@@ -7,6 +7,6 @@
 
  [Interface](Interface)
 # Testing
- [Dodge Setup](Dodge Setup)
+ [Dodge](Dodge)
 
- [Starlink Versions](Starlink Versions)
+ [Versions](Versions)

@@ -7,6 +7,6 @@
 
  [Interface](Interface)
 # Testing
- [Dodge](Dodge Testing)
+ [Dodge](Dodge Setup)
 
  [Versions](Versions)

@@ -1,0 +1,1 @@
+Before creating Starlink Saga, the basic fundamentals of the game were coded. Testing videos of this is shown below

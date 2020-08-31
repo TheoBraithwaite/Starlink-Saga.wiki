@@ -2,5 +2,5 @@ Before creating Starlink Saga, the basic fundamentals of the game were coded. Te
 
 [![Video testing](https://img.youtube.com/vi/OrJ51s5mtfU/1.jpg)](https://youtu.be/OrJ51s5mtfU)
 <a href="https://youtu.be/OrJ51s5mtfU">
- <img src="https://img.youtube.com/vi/OrJ51s5mtfU/1.jpg" alt="Watch the video" width="240"/>
+ <img src="https://img.youtube.com/vi/OrJ51s5mtfU/1.jpg" alt="Watch the video" width="480"/>
 </a>
